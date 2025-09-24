@@ -1,0 +1,113 @@
+@font-face {
+    font-family: segoi-ui;
+    src: url('../segoe-ui-4-cufonfonts/Segoe\ UI.ttf');
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 79.5%;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+    font-family: segoi-ui;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container{
+    width: 120rem;
+    margin: 0 auto;
+}
+
+.navbar{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.navbar a{
+    display: flex;
+    flex-basis: 6%;
+}
+
+.nav-items{
+    display: flex;
+}
+
+.nav-items li{
+    margin: 0 1rem;
+    font-size: 3rem;
+    list-style: none;
+    font-size: 20px;
+}
+
+.nav-items li a{
+    color:#053477;
+    text-decoration: none;
+}
+
+.nav-items li a:hover{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(55, 55, 245);
+    padding: 0.5ch;
+    margin: 0.2px;
+    border-radius: 0.5rem;    
+}
+
+.background-image{
+    background-image: url("../img/site-header-background.jpeg");
+    background-position: center center;
+    background-size: cover;
+    background-attachment: scroll;
+    position:relative;
+    background-repeat: no-repeat;
+    align-content: center;
+    height: 80rem;
+}
+
+.background-image h1{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    font-weight: normal;
+    padding-left: 40rem;
+    padding-bottom: 20rem;
+    font-size: 4rem;
+}
+
+h1{
+    display: flex;
+    color: #2a4b7a;
+    height: 5.8rem;
+}
+
+h2{
+    display: flex;
+    font-size: 4rem;
+    color: #2a4b7a;
+    flex-direction: column;
+    margin-top: 30rem;
+}
+
+.card{
+    flex-basis: 33%;
+    display: flex;
+    flex-direction: column;
+    height: 65rem;
+}
+
+.card-img{
+    width: 5cm;
+}
+
+.card-descrip{
+    font-size: 1.5rem;
+    color: #053477;
+    margin-left: 10rem;
+}
